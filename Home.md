@@ -6,4 +6,7 @@ This is code
     set y ;
     run;
 
+My picture
+![Sculpture by the sea](https://i.imgur.com/8r60vmi.png)
+
 done
